@@ -10,9 +10,22 @@ world news in one image". [See the bounty page](https://make.fun/bounty/news-ima
 - Account: [@xcloudss](https://make.fun/u/xcloudss)
 - Reward: $100 USDC total, 50 paid places, $20 for 1st place
 - Entries close: 30 Nov 2026, 07:00 WIB (2026-11-30T00:00:00Z)
-- Entry image: `world-news-28-nov-2026.png` (1024×1024 PNG, 266,375 bytes,
-  SHA-256 `00e8d973878b3a03efc19ff9f40b6c9614ac4790a268a8f138742a67c276641b`)
-  — v4 (29 Nov 2026): 38 stories, every region 3–6, all 19 fields; v3
+- Entry image: `world-news-28-nov-2026.png` (1024×1024 PNG, 185,539 bytes,
+  SHA-256 `fab1808db5159561fa840df5d89fc4598c2a8a750ae82bfe6fe962bfff4f2a59`)
+  — v12 broadsheet (29 Nov 2026): same 38 stories as v11, with all 27
+  ALSO ON headlines rewritten as past-tense outcome sentences and a
+  status legend on the map label line — 11 lead cards in 4 rows,
+  key-numbers strip, pinned world map with
+  11 pins, compact ALSO ON list for the other 27 stories. Two new scene
+  keys (radar for the Saab order, server for the Donghae AI hub).
+  v5 (29 Nov 2026): 38 stories, every region 3–6, all 19 fields; nine
+  story swaps vs v4 (Kamchatka M6.7, Donghae AI hub, Brentford 4-0 as new
+  lead #3, Tbilisi march, Crete migrants, Saab €450m radar order, Samsour
+  retaken, Bethlehem Christmas in; Albania, France march, Alaves, Eisenkot,
+  Gachagua, P7.2T budget, Deepam, Shanghai chips, Falcon 9 out); DATE CHECK
+  now names the excluded near-miss stories (Uganda Ebola trial, Peru
+  helicopter crash); masthead/footer field counts fixed 18 → 19. v4
+  (29 Nov 2026): 38 stories, every region 3–6, all 19 fields; v3
   (36 stories) lost to v2 on both mock judges (GLM 0.30, Claude 0.40)
   for reduced breadth, so West Bank + Argentina–Brazil are back and
   Hockey replaces DMK in South Asia (keeps courts, all 19 fields).
@@ -88,10 +101,11 @@ Falcon 9 rolls out for the ISS run.
 
 - Generator run twice writes identical bytes (SHA-256 above).
 - `main.py` run twice writes an identical `/output/entry.png`.
-- 38 stories, 10 regions, 19 fields, 3 leads, 13 scenes, 13 pins,
-  8 timeline slots; grid bottom 968 of 973; closest map pins 18.7px apart.
-- Status: CONFIRMED 11, REPORTED 21, OFFICIAL 4, CLAIMED 2; flagged
-  (source has a stake): 4.
+- 38 stories, 10 regions, 19 fields, 11 lead cards, 27 also-on, 11 pins,
+  8 timeline slots; also-on list bottom 932 of 934; closest map pins
+  26.3px apart.
+- Status: CONFIRMED 11, REPORTED 16, OFFICIAL 8, CLAIMED 3; flagged
+  (source has a stake): 5.
 - All 19 text contrast pairs pass (worst 5.38:1); readable at 512px and
   300px.
 - Per-story evidence: see [SOURCES.md](SOURCES.md). Build log:
